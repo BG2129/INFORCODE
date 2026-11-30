@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rangkuman &amp; Prediksi Soal Informatika</title>
+<style>
+:root{--bg:#fff;--card:#fff;--ink:#1f2d5c;--mut:#51608f;--line:#d9e6ff;--b:#2F80FF;--c:#00B8D4;--o:#FF9F1C;--p:#FF5C8A;--g:#1FC27A;--v:#7C5CFF;--soft:#F1F6FF;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13203f;--card:#1b2b52;--ink:#eaf1ff;--mut:#b6c4ea;--line:#32497f;--soft:#223662}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);line-height:1.65;background-color:var(--bg);
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-attachment:fixed}
+header{position:relative;overflow:hidden;text-align:center;padding:46px 18px 40px;color:#fff;background:linear-gradient(120deg,var(--b),var(--c) 55%,var(--g));border-radius:0 0 28px 28px}
+header h1{margin:.2em 0;font-size:clamp(1.6rem,5.5vw,2.6rem);font-weight:900}
+header p{margin:0 auto;max-width:560px;font-weight:600}
+.bits{font-family:Consolas,monospace;font-size:clamp(1rem,4vw,1.5rem);letter-spacing:.3em;opacity:.85}
+.dec{position:absolute;font-size:2rem;animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px) rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.dec{animation:none}html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top,0px));background:var(--bg);border-bottom:3px solid var(--b)}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;padding:6px 14px;border-radius:10px;background:var(--soft);border:2px solid var(--line)}
+nav a:hover,nav a:focus-visible{background:var(--b);color:#fff;outline:none}
+main{max-width:980px;margin:0 auto;padding:18px 14px 60px}
+section{margin:34px 0}
+h2{font-size:clamp(1.3rem,4.5vw,1.8rem);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+h2 .n{display:grid;place-items:center;min-width:46px;height:46px;border-radius:12px;color:#fff;font-size:1.3rem;background:var(--a)}
+h2 small{font-size:.8rem;font-weight:600;color:var(--mut)}
+h3{margin:.2em 0 .4em;font-size:1.08rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border-radius:16px;padding:14px 18px;border:2px solid var(--line);border-left:8px solid var(--a,var(--b));box-shadow:0 4px 0 var(--line)}
+.card ul{margin:.3em 0;padding-left:1.2em}
+.tip{background:var(--soft);border:2px dashed var(--a,var(--o));border-radius:14px;padding:10px 14px;margin:12px 0;font-weight:600}
+.tw{overflow-x:auto;border-radius:14px;border:2px solid var(--line);background:var(--card);margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:420px}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--a,var(--b));color:#fff}
+pre{margin:10px 0;padding:12px 14px;overflow-x:auto;background:var(--soft);border:2px solid var(--line);border-radius:12px;font:600 .9rem/1.5 Consolas,monospace;color:var(--ink)}
+code{background:var(--soft);border:1px solid var(--line);padding:1px 6px;border-radius:6px;font-family:Consolas,monospace;font-weight:600}
+details{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+.q{background:var(--card);border-radius:16px;border:2px solid var(--line);padding:14px 16px;margin:14px 0}
+.q p{margin:.2em 0 .6em;font-weight:700}
+.o{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--soft);border:2px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.o:hover{border-color:var(--b)}
+.o.ok{background:#c9f6df;border-color:var(--g);color:#0e5a38}.o.no{background:#ffd9e3;border-color:var(--p);color:#8a1c3c}
+.ex{display:none;margin-top:8px;font-size:.95rem;color:var(--mut)}.q.done .ex{display:block}
+#skor{position:sticky;bottom:10px;margin:14px auto 0;width:max-content;max-width:100%;background:var(--b);color:#fff;font-weight:800;padding:8px 20px;border-radius:99px;box-shadow:0 4px 0 rgba(31,45,92,.25)}
+.cv{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.cv input{font:inherit;width:100%;padding:8px 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+button.rs{font:inherit;font-weight:700;border:0;background:var(--o);color:#fff;border-radius:99px;padding:8px 18px;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+footer{text-align:center;padding:20px;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+<span class="dec" style="left:6%;top:16%">🤖</span><span class="dec" style="right:7%;top:12%;animation-delay:1s">📡</span><span class="dec" style="left:14%;bottom:10%;animation-delay:2s">⚛️</span><span class="dec" style="right:14%;bottom:8%;animation-delay:.5s">💡</span>
+<div class="bits">0101 1010 1100</div>
+<h1>Rangkuman &amp; Prediksi Soal Informatika</h1>
+<p>6 materi: dari AI sampai operasi bitwise. Siap hadapi ujian besok! 🚀</p>
+</header>
+<nav aria-label="Menu"><a href="#m1">1 Masa Depan</a><a href="#m2">2 SBC</a><a href="#m3">3 Arduino</a><a href="#m4">4 Komputasional</a><a href="#m5">5 Operator</a><a href="#m6">6 Biner</a><a href="#kuis">Prediksi PG</a><a href="#essay">Uraian</a></nav>
+<main>
+
+<section id="m1" style="--a:var(--b)"><h2><span class="n">1</span>Informatika Sekarang &amp; Masa Depan</h2>
+<div class="grid">
+<div class="card" style="--a:var(--b)"><h3>🤖 Kecerdasan Buatan (AI)</h3>Sistem komputer yang meniru kecerdasan manusia: belajar dari data (machine learning), mengenali gambar/suara, dan membuat konten (AI generatif). Contoh: asisten virtual, rekomendasi video, deteksi wajah.</div>
+<div class="card" style="--a:var(--c)"><h3>📡 Internet of Things (IoT)</h3>Benda fisik bersensor yang terhubung internet dan saling bertukar data. Contoh: smart home, jemuran pintar, pemantau pertanian. Alurnya: sensor → konektivitas → cloud/pemrosesan → aksi.</div>
+<div class="card" style="--a:var(--v)"><h3>⚛️ Komputasi Kuantum</h3>Memakai qubit yang dapat bernilai 0 dan 1 sekaligus (superposisi). Sangat cepat untuk masalah tertentu seperti simulasi molekul dan kriptografi, tetapi masih dalam pengembangan.</div>
+</div>
+<div class="tip">Ingat juga dampaknya: privasi data, bias algoritma, keamanan siber, etika penggunaan AI, dan perubahan jenis pekerjaan.</div></section>
+
+<section id="m2" style="--a:var(--c)"><h2><span class="n">2</span>Sistem Komputer: SBC vs SBController</h2>
+<div class="tw"><table style="--a:var(--c)"><tr><th>Aspek</th><th>SBC (Single Board Computer)</th><th>SBController</th></tr>
+<tr><td>Contoh</td><td>Raspberry Pi</td><td>Arduino Uno</td></tr>
+<tr><td>Fungsi</td><td>Komputer utuh di satu papan</td><td>Pengendali tugas khusus (sensor, aktuator)</td></tr>
+<tr><td>Sistem operasi</td><td>Ada (misalnya Linux)</td><td>Tidak ada, satu program berulang</td></tr>
+<tr><td>Prosesor &amp; memori</td><td>Kuat, RAM besar</td><td>Sederhana, memori kecil</td></tr>
+<tr><td>Konsumsi daya</td><td>Lebih besar</td><td>Hemat</td></tr>
+<tr><td>Penerapan</td><td>Server mini, media center, robot kompleks</td><td>Alarm, timbangan digital, lampu otomatis</td></tr></table></div>
+<div class="tip" style="--a:var(--c)">Analisis kasus: butuh banyak tugas, layar, atau jaringan → SBC. Butuh kontrol sederhana, murah, hemat daya → SBController.</div></section>
+
+<section id="m3" style="--a:var(--o)"><h2><span class="n">3</span>Simulasi &amp; Proyek Arduino</h2>
+<div class="tw"><table style="--a:var(--o)"><tr><th>Wokwi</th><th>Tinkercad</th></tr>
+<tr><td>Simulator online berbasis kode, mendukung Arduino, ESP32, Raspberry Pi Pico</td><td>Simulator online dari Autodesk, ramah pemula, komponen seret-lepas</td></tr>
+<tr><td>Lebih fleksibel dan mirip pemrograman nyata</td><td>Ada mode blok kode dan teks, fokus Arduino Uno</td></tr></table></div>
+<div class="grid">
+<div class="card" style="--a:var(--o)"><h3>Running text / LED berjalan</h3>Beberapa LED menyala bergantian sehingga tampak bergerak. Gunakan perulangan dan <code>delay()</code> untuk mengatur kecepatan.
+<pre>for (int i = 2; i &lt;= 9; i++) {
+  digitalWrite(i, HIGH);
+  delay(200);
+  digitalWrite(i, LOW);
+}</pre></div>
+<div class="card" style="--a:var(--p)"><h3>Contoh proyek</h3><ul><li>Tempat makan hewan otomatis</li><li>Sensor pintu bergerak</li><li>Lampu sepeda sensor cahaya</li><li>Timbangan digital</li><li>Jemuran pintar</li><li>Password pintu</li><li>Alarm keamanan toko</li></ul></div></div></section>
+
+<section id="m4" style="--a:var(--g)"><h2><span class="n">4</span>Berpikir Komputasional &amp; C di Arduino</h2>
+<div class="grid">
+<div class="card" style="--a:var(--b)"><h3>4 pilar</h3><ul><li><b>Dekomposisi</b>: memecah masalah besar jadi bagian kecil</li><li><b>Pengenalan pola</b>: mencari kesamaan/keteraturan</li><li><b>Abstraksi</b>: fokus pada hal penting, abaikan detail</li><li><b>Algoritma</b>: menyusun langkah penyelesaian berurutan</li></ul></div>
+<div class="card" style="--a:var(--g)"><h3>Struktur program Arduino</h3><pre>int led = 13;
+void setup() {
+  pinMode(led, OUTPUT);
+}
+void loop() {
+  digitalWrite(led, HIGH);
+  delay(1000);
+  digitalWrite(led, LOW);
+  delay(1000);
+}</pre></div></div>
+<div class="tw"><table style="--a:var(--g)"><tr><th>Perintah</th><th>Fungsi</th></tr>
+<tr><td><code>setup()</code></td><td>Dijalankan sekali di awal</td></tr><tr><td><code>loop()</code></td><td>Dijalankan berulang terus</td></tr>
+<tr><td><code>pinMode(pin, mode)</code></td><td>Atur pin sebagai INPUT/OUTPUT</td></tr><tr><td><code>digitalWrite / digitalRead</code></td><td>Tulis/baca nilai HIGH atau LOW</td></tr>
+<tr><td><code>analogRead</code></td><td>Baca sensor analog (0 sampai 1023)</td></tr><tr><td><code>delay(ms)</code></td><td>Jeda dalam milidetik</td></tr>
+<tr><td><code>Serial.begin / println</code></td><td>Komunikasi dan cetak ke serial monitor</td></tr></table></div>
+<div class="tip" style="--a:var(--g)">Tipe data: <code>int</code> bulat, <code>float</code> desimal, <code>bool</code> true/false, <code>char</code> satu karakter. Akhiri pernyataan dengan <code>;</code> dan komentar dengan <code>//</code>.</div></section>
+
+<section id="m5" style="--a:var(--p)"><h2><span class="n">5</span>Operator Pembandingan &amp; Boolean</h2>
+<div class="grid">
+<div class="card" style="--a:var(--p)"><h3>Pembandingan (hasil true/false)</h3><ul><li><code>==</code> sama dengan</li><li><code>!=</code> tidak sama dengan</li><li><code>&gt;</code> <code>&lt;</code> lebih besar / lebih kecil</li><li><code>&gt;=</code> <code>&lt;=</code> besar atau sama / kecil atau sama</li></ul><p>Awas: <code>=</code> itu pengisian, <code>==</code> itu perbandingan.</p></div>
+<div class="card" style="--a:var(--v)"><h3>Boolean</h3><ul><li><code>&amp;&amp;</code> AND: true jika keduanya true</li><li><code>||</code> OR: true jika salah satu true</li><li><code>!</code> NOT: membalik nilai</li></ul>
+<pre>if (cahaya &lt; 300 &amp;&amp; gerak == HIGH) {
+  digitalWrite(lampu, HIGH);
+}</pre></div></div>
+<div class="tw"><table style="--a:var(--p)"><tr><th>A</th><th>B</th><th>A AND B</th><th>A OR B</th><th>NOT A</th></tr>
+<tr><td>T</td><td>T</td><td>T</td><td>T</td><td>F</td></tr><tr><td>T</td><td>F</td><td>F</td><td>T</td><td>F</td></tr>
+<tr><td>F</td><td>T</td><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>F</td><td>F</td><td>T</td></tr></table></div></section>
+
+<section id="m6" style="--a:var(--v)"><h2><span class="n">6</span>Bilangan Biner &amp; Operasi Bitwise</h2>
+<div class="grid">
+<div class="card" style="--a:var(--v)"><h3>Desimal ke biner</h3>Bagi 2 berulang, catat sisa, baca dari bawah ke atas.<pre>13 / 2 = 6 sisa 1
+ 6 / 2 = 3 sisa 0
+ 3 / 2 = 1 sisa 1
+ 1 / 2 = 0 sisa 1
+13 = 1101</pre></div>
+<div class="card" style="--a:var(--b)"><h3>Biner ke desimal</h3>Kalikan tiap bit dengan 2 pangkat posisinya (kanan = 2⁰).<br>1101 = 8 + 4 + 0 + 1 = 13
+<h3>Bitwise (per bit)</h3><ul><li><code>&amp;</code> AND: 1 jika keduanya 1</li><li><code>|</code> OR: 1 jika salah satu 1</li><li><code>^</code> XOR: 1 jika bit berbeda</li></ul></div></div>
+<div class="card" style="--a:var(--o);margin-top:14px"><h3>🧮 Kalkulator bitwise</h3>
+<div class="cv"><label>A (desimal)<input id="ia" type="number" min="0" max="255" value="12"></label><label>B (desimal)<input id="ib" type="number" min="0" max="255" value="10"></label></div>
+<pre id="hasil"></pre></div></section>
+
+<section id="kuis" style="--a:var(--b)"><h2><span class="n">✍️</span>Prediksi Soal Pilihan Ganda</h2>
+<p>Klik jawaban untuk melihat benar atau salah beserta penjelasan.</p>
+<div id="quiz"></div><div id="skor">Skor: 0 / 0</div>
+<p style="text-align:center"><button class="rs" onclick="mulai()">Ulang soal 🔄</button></p></section>
+
+<section id="essay" style="--a:var(--v)"><h2><span class="n">📝</span>Prediksi Soal Uraian</h2>
+<details><summary>1. Jelaskan perbedaan SBC dan SBController beserta satu contoh penerapannya.</summary><p>SBC adalah komputer utuh dengan OS, prosesor dan RAM besar (Raspberry Pi) untuk banyak tugas. SBController adalah pengendali tanpa OS yang menjalankan satu program berulang (Arduino Uno) untuk kontrol sederhana. Contoh: Raspberry Pi sebagai media center, Arduino untuk alarm toko.</p></details>
+<details><summary>2. Terapkan 4 pilar berpikir komputasional pada proyek jemuran pintar.</summary><p>Dekomposisi: sensor hujan, sensor cahaya, motor penarik. Pola: hujan atau gelap berarti jemuran ditarik. Abstraksi: hanya kondisi cuaca yang penting. Algoritma: baca sensor, jika hujan atau gelap tarik jemuran, jika tidak keluarkan jemuran.</p></details>
+<details><summary>3. Tulis program Arduino agar LED pin 8 berkedip tiap 0,5 detik.</summary><pre>void setup(){ pinMode(8, OUTPUT); }
+void loop(){
+  digitalWrite(8, HIGH); delay(500);
+  digitalWrite(8, LOW);  delay(500);
+}</pre></details>
+<details><summary>4. Buat tabel kebenaran A AND NOT B.</summary><p>A=T,B=T: F. A=T,B=F: T. A=F,B=T: F. A=F,B=F: F. (Hanya true saat A true dan B false.)</p></details>
+<details><summary>5. Hitung 25 ke biner, lalu 25 AND 14 dan 25 XOR 14.</summary><p>25 = 11001, 14 = 01110. AND = 01000 = 8. XOR = 10111 = 23.</p></details></section>
+</main>
+<footer>Semangat ujiannya, kamu pasti bisa! 💻✨</footer>
+
+<script>
+const Q=[
+["IoT adalah...",["Internet yang hanya untuk komputer","Benda fisik bersensor yang terhubung internet dan bertukar data","Bahasa pemrograman","Jenis memori"],1,"Internet of Things: perangkat fisik terhubung internet untuk mengirim dan menerima data."],
+["Keunggulan qubit pada komputasi kuantum adalah...",["Selalu bernilai 0","Hanya bernilai 1","Dapat bernilai 0 dan 1 sekaligus (superposisi)","Tidak butuh listrik"],2,"Superposisi memungkinkan qubit mewakili 0 dan 1 secara bersamaan."],
+["Perbedaan utama SBC dengan SBController...",["SBC punya sistem operasi, SBController tidak","SBController punya OS, SBC tidak","Keduanya tanpa OS","SBC tidak bisa diprogram"],0,"SBC (Raspberry Pi) menjalankan OS, sedangkan Arduino menjalankan satu program."],
+["Arduino Uno termasuk...",["SBC","SBController","Sistem operasi","Simulator"],1,"Arduino Uno adalah mikrokontroler (SBController)."],
+["Fungsi Arduino yang dijalankan berulang terus-menerus...",["setup()","loop()","main()","start()"],1,"loop() berjalan berulang; setup() hanya sekali."],
+["pinMode(13, OUTPUT) berarti...",["Membaca sensor pin 13","Mengatur pin 13 sebagai keluaran","Mematikan pin 13","Menunda 13 ms"],1,"pinMode mengatur mode pin: INPUT atau OUTPUT."],
+["Simulator online yang mendukung ESP32 dan Raspberry Pi Pico...",["Tinkercad","Wokwi","Paint","Excel"],1,"Wokwi mendukung berbagai papan, termasuk ESP32 dan Pico."],
+["Berfokus pada informasi penting dan mengabaikan detail yang tidak perlu disebut...",["Dekomposisi","Pengenalan pola","Abstraksi","Algoritma"],2,"Itu definisi abstraksi."],
+["Mencari kesamaan atau keteraturan dari beberapa masalah disebut...",["Dekomposisi","Pengenalan pola","Abstraksi","Debugging"],1,"Pengenalan pola mencari kesamaan atau keteraturan."],
+["Hasil dari (8 != 8) || (5 > 2) adalah...",["true","false","error","0 saja"],0,"8 != 8 false; 5 > 2 true; false OR true = true."],
+["Hasil dari !(true && false) adalah...",["true","false","null","error"],0,"true && false = false; NOT false = true."],
+["Bilangan biner 1101 sama dengan desimal...",["11","12","13","14"],2,"8 + 4 + 0 + 1 = 13."],
+["12 & 10 (AND bitwise) menghasilkan...",["6","8","10","14"],1,"1100 AND 1010 = 1000 = 8."],
+["6 ^ 3 (XOR bitwise) menghasilkan...",["3","4","5","7"],2,"110 XOR 011 = 101 = 5."]
+];
+let sk=0,jb=0;
+function mulai(){sk=0;jb=0;const w=document.getElementById('quiz');w.innerHTML='';
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';
+const p=document.createElement('p');p.textContent=(i+1)+'. '+q[0];d.appendChild(p);
+q[1].forEach((o,j)=>{const b=document.createElement('button');b.className='o';b.textContent=String.fromCharCode(65+j)+'. '+o;
+b.onclick=()=>{if(d.classList.contains('done'))return;d.classList.add('done');jb++;
+d.querySelectorAll('.o')[q[2]].classList.add('ok');
+if(j===q[2])sk++;else b.classList.add('no');upd()};d.appendChild(b)});
+const e=document.createElement('div');e.className='ex';e.textContent='💡 '+q[3];d.appendChild(e);w.appendChild(d)});upd()}
+function upd(){document.getElementById('skor').textContent='Skor: '+sk+' / '+jb+' (dari '+Q.length+')'}
+function hit(){const a=Math.max(0,Math.min(255,parseInt(ia.value)||0)),b=Math.max(0,Math.min(255,parseInt(ib.value)||0));
+const f=n=>n.toString(2).padStart(8,'0');
+hasil.textContent='A     = '+f(a)+' ('+a+')\nB     = '+f(b)+' ('+b+')\nA & B = '+f(a&b)+' ('+(a&b)+')\nA | B = '+f(a|b)+' ('+(a|b)+')\nA ^ B = '+f(a^b)+' ('+(a^b)+')'}
+ia.oninput=hit;ib.oninput=hit;hit();mulai();
+</script>
+</body>
+</html>
